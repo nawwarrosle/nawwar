@@ -1,3 +1,1 @@
-print("Enter your number:")
-number = input()
-print(f"Your number is {number}")
+
